@@ -28,14 +28,16 @@ from quivercombinatorics import *
 ```
 to get started.
 
-Alternatively, you can run it from your browser in a notebook here using [binder](https://mybinder.org/v2/gh/QuiverCombinatoricsTools/binder/HEAD).
+Alternatively, you can try it in your browser without installing anything: [launch the example notebook on Binder](https://mybinder.org/v2/gh/QuiverCombinatoricsTools/binder/HEAD?urlpath=lab/tree/example.ipynb) (the binder repository is [here](https://github.com/QuiverCombinatoricsTools/binder)). The notebook walks through the whole documentation.
+
+[![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/QuiverCombinatoricsTools/binder/HEAD?urlpath=lab/tree/example.ipynb)
 
 # Documentation
 
 You can read the documentation of *QuiverCombinatoricsTools* as:
 
 * [a webpage](https://quivercombinatoricstools.github.io/)
-* [a pdf](https://raw.githubusercontent.com/QuiverCombinatoricsTools/quivercombinatoricstools.github.io/main/docs/_static/quivercombinatoricstools.pdf)
+* [a pdf](https://quivercombinatoricstools.github.io/_static/quivercombinatoricstools.pdf)
 
 This builds on *QuiverTools*, and you can read the documentation of *QuiverTools* as:
 
